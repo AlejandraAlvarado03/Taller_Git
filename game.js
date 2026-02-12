@@ -7,6 +7,11 @@ function Guessgame(){
             alert("Felicidades, ganaste");
             break;
         }
-
+        
+        if (Math.abs(num - n) <= 10){
+            alert("CALIENTE");
+        }else{
+            alert("FRIO")
+        }
     }
 }
